@@ -42,3 +42,10 @@ the Watch counted. Common problems:
 - The Watch counts fewer squats than you did.
 - The Watch counts squats you didn't do.
 - Counting stops when the Watch screen turns off.
+
+## The research
+
+- [Steves et al., 2016, *Gerontology*](https://pubmed.ncbi.nlm.nih.gov/26551663/): in 324 healthy female twins, greater leg power predicted less cognitive decline over 10 years.
+- [Gao et al., 2024, *Scandinavian Journal of Medicine & Science in Sports*](https://doi.org/10.1111/sms.14628): in 18 overweight and obese men, squat or walking breaks every 45 minutes lowered after-meal blood glucose more than one 30-minute walk.
+
+Cadence is a habit tool, not medical advice.
