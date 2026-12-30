@@ -5,7 +5,7 @@ permalink: /privacy
 
 # Cadence privacy policy
 
-Effective October 17, 2026
+Effective December 29, 2026
 
 Lancaster Agile Systems LLC operates Cadence ("the app"). In this policy, "we" and "us" mean
 Lancaster Agile Systems LLC. This policy explains what the app keeps, where it keeps it, and what
@@ -118,6 +118,6 @@ https://github.com/milxliv/cadence-support/commits/main/PRIVACY.md
 ## Contact
 
 Send privacy questions and requests to
-[support@ic-lancaster.com](mailto:support@ic-lancaster.com).
+[support@lasys.io](mailto:support@lasys.io).
 
 Lancaster Agile Systems LLC

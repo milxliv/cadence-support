@@ -17,7 +17,7 @@ permalink: /support
 3. Fill in the fields, and then click **Create**.
 
 You need a free GitHub account to open an issue. If you don't have one, email the same details
-to [support@ic-lancaster.com](mailto:support@ic-lancaster.com).
+to [support@lasys.io](mailto:support@lasys.io).
 
 Lancaster Agile Systems LLC operates Cadence.
 

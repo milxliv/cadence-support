@@ -15,6 +15,8 @@ https://github.com/milxliv/cadence-support/issues/new/choose
 - **Bug report**: the app crashes, freezes, shows something wrong, or a feature doesn't work.
 - **Miscounted round**: your Apple Watch counted more or fewer squats than you did.
 
+Prefer email? Write to [support@lasys.io](mailto:support@lasys.io).
+
 [SUPPORT.md](SUPPORT.md) lists what to include and how soon to expect an answer.
 
 Issues are public. Don't post your email address, phone number, or health details such as heart
@@ -47,5 +49,8 @@ the Watch counted. Common problems:
 
 - [Steves et al., 2016, *Gerontology*](https://pubmed.ncbi.nlm.nih.gov/26551663/): in 324 healthy female twins, greater leg power predicted less cognitive decline over 10 years.
 - [Gao et al., 2024, *Scandinavian Journal of Medicine & Science in Sports*](https://doi.org/10.1111/sms.14628): in 18 overweight and obese men, squat or walking breaks every 45 minutes lowered after-meal blood glucose more than one 30-minute walk.
+
+Neither study tested Cadence or its ten-squats-an-hour routine. In the 2024 study, each break was
+about three minutes long, and short walks worked as well as squats.
 
 Cadence is a habit tool, not medical advice.
